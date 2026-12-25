@@ -56,7 +56,7 @@ Meu primeiro interesse foi por Jogos Digitais e Animação 2D/3D. Hoje, vejo ess
 | *Sailor Moon* | Toei Animation   
 | *OneShot* | Future Cat   
 
-## 🛠️ Ferramentas e linguagens
+## 🎭️ Ferramentas e linguagens
 
 ![HTML5](https://img.shields.io/badge/HTML5-FFD6E0?style=for-the-badge&logo=html5&logoColor=5A4A55)
 ![CSS](https://img.shields.io/badge/CSS-FFF1A8?style=for-the-badge&logo=css&logoColor=5A4A55)
