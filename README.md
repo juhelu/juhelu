@@ -19,11 +19,10 @@ No Exterior, me Comunico como SAT | No Brasil, como JHR, Honrando meu Pais
 
 ## ✨ Jornada
 
-Meus primeiros projetos nasceram no último ano da faculdade. Me tornei empresária, morei sozinha por um período, comprei meu próprio domínio no Registro.br e hospedei meu código com a minha cara. Investi para manter o site no ar e usei o que aprendi para publicar, de forma autoral, meu desenvolvimento acadêmico em tecnologia.
+Meus primeiros projetos nasceram no último ano da faculdade. Me tornei empresária, morei sozinha por um período, comprei meu próprio domínio no Registro.br e hospedei meu código com a minha cara. Investi para manter o site no ar e usei o que aprendi para publicar, de forma autoral, meu desenvolvimento acadêmico em tecnologia. Aquele domínio, hoje desativado, reunia trabalhos para terceiros sob outro nome.   
+Deixei essa identidade para trás e trilhei um novo caminho de forma independente. Hoje, meus códigos-fonte estão no GitHub Pages.
 
-Aquele domínio, hoje desativado, reunia trabalhos para terceiros sob outro nome. Deixei essa identidade para trás e trilhei um novo caminho de forma independente. Hoje, meus códigos-fonte estão no GitHub Pages.
-
-## 🌿 Projetos e Criações
+## 🔭 Projetos e Criações
 
 <table>
   <tr>
