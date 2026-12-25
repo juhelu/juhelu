@@ -27,13 +27,13 @@ Deixei essa identidade para trás e trilhei um novo caminho de forma independent
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="assets/L0G.png" alt="Logo Mortua Flora" width="140"><br>
+      <img src="L0G.png" alt="Logo Mortua Flora" width="140"><br>
       <h3>Mortua Flora</h3>
       <p>Plantas e Sementes Raras</p>
       <a href="https://github.com/juhelu/MortuaFlora"><img src="https://img.shields.io/badge/Ver_projeto-FFF1A8?style=for-the-badge" alt="Ver Mortua Flora"></a>
     </td>
     <td align="center" width="50%">
-      <img src="assets/FDA.png" alt="Logo Blue Fairy" width="140"><br>
+      <img src="FDA.png" alt="Logo Blue Fairy" width="140"><br>
       <h3>Blue Fairy</h3>
       <p>Cafeteria do Oriente Médio e da Ásia</p>
       <a href="https://github.com/juhelu/BlueFairy"><img src="https://img.shields.io/badge/Ver_projeto-FFD6E0?style=for-the-badge" alt="Ver Blue Fairy"></a>
